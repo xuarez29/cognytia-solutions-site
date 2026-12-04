@@ -41,6 +41,10 @@ Flujo recomendado: crear una rama, subirla, revisar la vista previa de Vercel, a
 
 ## Historial
 
+### 3 dic 2026 (enlace a cursos oculto)
+
+1. **Se quitó "Cursos" del menú y del pie de página** (`src/data/navigation.js`), a petición de Carlos, "por ahora". La página del curso sigue publicada en `/cursos/conservadores-cosmeticos/` y en `public/sitemap.xml`; solo se quitó el enlace desde la página principal. Para volver a mostrarlo, restaurar la línea `{ label: 'Cursos', href: '/cursos/conservadores-cosmeticos/' }` antes de "Contacto".
+
 ### 16 nov 2026 (copy v2.0, PR #31, publicado)
 
 Actualización del mensaje del sitio a partir del documento "Propuesta de actualización de copy v2.0" que escribió Carlos. Solo cambia la comunicación; el sistema visual, la paleta, el logo, la animación y las integraciones quedan igual. Se trabajó en la rama `update/brand-messaging-v2`; Carlos lo aprobó de forma explícita ("Aprobado") y se publicó con el PR #31. Verificado en producción: título y textos nuevos, raíz, curso, sitemap y og-image responden 200; la página del curso no cambió.

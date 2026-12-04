@@ -12,7 +12,6 @@ export const navLinks = [
   { label: 'Notion',     href: '#notion'    },
   { label: 'Proceso',    href: '#proceso'   },
   { label: 'Proyectos',  href: '#proyectos' },
-  { label: 'Cursos',     href: '/cursos/conservadores-cosmeticos/' },
   { label: 'Contacto',   href: '#contacto'  },
 ]
 
