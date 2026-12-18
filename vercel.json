@@ -9,16 +9,38 @@
       "destination": "/cursos/conservadores-cosmeticos/privacidad/index.html"
     },
     {
-      "source": "/cursos/ia-al-dia-2026",
-      "destination": "/cursos/ia-al-dia-2026/index.html"
+      "source": "/cursos/ia-al-dia-2027",
+      "destination": "/cursos/ia-al-dia-2027/index.html"
     },
     {
-      "source": "/cursos/ia-al-dia-2026/privacidad",
-      "destination": "/cursos/ia-al-dia-2026/privacidad/index.html"
+      "source": "/cursos/ia-al-dia-2027/privacidad",
+      "destination": "/cursos/ia-al-dia-2027/privacidad/index.html"
     },
     {
       "source": "/(.*)",
       "destination": "/"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/cursos/ia-al-dia-2026",
+      "destination": "/cursos/ia-al-dia-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/cursos/ia-al-dia-2026/",
+      "destination": "/cursos/ia-al-dia-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/cursos/ia-al-dia-2026/privacidad",
+      "destination": "/cursos/ia-al-dia-2027/privacidad/",
+      "permanent": true
+    },
+    {
+      "source": "/cursos/ia-al-dia-2026/privacidad/",
+      "destination": "/cursos/ia-al-dia-2027/privacidad/",
+      "permanent": true
     }
   ]
 }
