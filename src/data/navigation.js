@@ -12,6 +12,7 @@ export const navLinks = [
   { label: 'Notion',     href: '#notion'    },
   { label: 'Proceso',    href: '#proceso'   },
   { label: 'Proyectos',  href: '#proyectos' },
+  { label: 'Cursos',     href: '/cursos/ia-al-dia-2026/' },
   { label: 'Contacto',   href: '#contacto'  },
 ]
 
