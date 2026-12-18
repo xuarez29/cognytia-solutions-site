@@ -2,7 +2,7 @@
 
 Bitácora del sitio para retomar el trabajo. Léela antes de hacer cambios y actualízala al terminar.
 
-Última actualización: 16 de noviembre de 2026, cierre del día (paleta "Electric Teal", imágenes nuevas y guía de marca en PDF).
+Última actualización: 17 de diciembre de 2026 (curso «IA al día 2026» publicado y enlace «Cursos» de vuelta en el menú).
 
 ---
 
@@ -25,7 +25,7 @@ Bitácora del sitio para retomar el trabajo. Léela antes de hacer cambios y act
 - Sitio de una sola página. `src/App.jsx` define el orden de las secciones (`src/sections/`).
 - `npm run build` incluye un prerender (`scripts/prerender.js`): deja el HTML de la página en `dist/index.html` y React lo hidrata. No usar `window` ni `document` durante el render.
 - Sistema visual en `src/index.css` (variables, retícula, tipografía, botones). Colores de marca en `tailwind.config.js` (paleta "Electric Teal"): teal `#00C4BA`, oscuro `#123638`, gris del logotipo `#606B77`; el logo usa `#00A69C`.
-- `vercel.json` reescribe todas las rutas a `/` (con reglas propias antes para la página del curso).
+- `vercel.json` reescribe todas las rutas a `/` (con reglas propias antes para las páginas de los cursos).
 
 ## Cómo trabajar
 
@@ -40,6 +40,19 @@ npm run build       # comprobar antes de subir
 Flujo recomendado: crear una rama, subirla, revisar la vista previa de Vercel, abrir un pull request y fusionarlo a `main` para publicar.
 
 ## Historial
+
+### 17 dic 2026 (curso «IA al día 2026», PR #34, publicado)
+
+Curso nuevo pedido por Carlos, aprobado de forma explícita («Aprobado, publícalo») y publicado el mismo día. Verificado en producción: responden 200 el curso (con y sin `/` final), su aviso de privacidad (con y sin `/`), CSS, imagen para compartir, sitemap y el curso de conservadores.
+
+1. **Página nueva** en `public/cursos/ia-al-dia-2026/` (HTML + CSS propios, sin React, como el curso de conservadores). A diferencia de ese curso, **sí lleva la marca CognytIA** y el sistema visual del sitio (Human-Centered Industrial, Electric Teal; las variables están copiadas en su `style.css`). Logo y menú enlazan a `/`. Sin biografía ni nombre del instructor.
+2. **Datos del curso** (de Carlos): «IA al día 2026», 4 horas, nivel principiante, martes 22 **o** martes 29 de diciembre de 2026 (mismo curso en dos fechas), 10:00 a 14:00 h (CDMX), Google Meet, **$499 MXN precio único**. Inscripción por WhatsApp 442 595 5891 y pago por transferencia. El temario (12 momentos WOW en 4 horas) es el texto de Carlos; el momento 10 (presentaciones) usa **ChatGPT**, no Canva AI (cambio de Carlos).
+3. **Secciones:** hero con carátula animada de 12 momentos, el curso (ficha), los 12 momentos por hora, ritmo de cada hora (barra de 60 min + resumen), principios, inscripción (sección oscura con una tarjeta por fecha y mensaje de WhatsApp según la fecha), preguntas y cierre. Barra fija en celular.
+4. **Cierre automático:** cada fecha deja de aceptar inscripciones al terminar el día anterior (22 dic 06:00 UTC y 29 dic 06:00 UTC). Después del 29 la página dice «Inscripciones cerradas» y ofrece avisar de la próxima edición.
+5. **Reglas copiadas del curso de conservadores** (Carlos las aceptó al elegir «mismas reglas»): mínimo 3 participantes por fecha, devolución íntegra hasta dos días antes de cada fecha, factura con IVA adicional. Sin constancia, PDF ni grabación (no se prometen).
+6. **Aviso de privacidad** en `/cursos/ia-al-dia-2026/privacidad/`, igual al de conservadores (mismo responsable y quien factura), con `noindex`.
+7. **Otros:** imagen para compartir `assets/og-ia-al-dia-2026.jpg` (hecha con HTML y Chrome headless; no hay script en el repo), JSON-LD `Course` con las dos fechas, GA4 con eventos `whatsapp_click` (incluye `fecha`) y `email_click`, entrada en `sitemap.xml` y dos reglas en `vercel.json`.
+8. **Menú:** «Cursos» volvió al menú y al pie (`src/data/navigation.js`), ahora apunta a `/cursos/ia-al-dia-2026/`. Cuando pase el curso, decidir si se oculta otra vez o se apunta a otro curso.
 
 ### 3 dic 2026 (enlace a cursos oculto)
 
