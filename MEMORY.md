@@ -2,7 +2,7 @@
 
 Bitácora del sitio para retomar el trabajo. Léela antes de hacer cambios y actualízala al terminar.
 
-Última actualización: 17 de diciembre de 2026 (curso «IA al día 2026» publicado y enlace «Cursos» de vuelta en el menú).
+Última actualización: 17 de diciembre de 2026 (curso «IA al día 2027» publicado y enlace «Cursos» de vuelta en el menú).
 
 ---
 
@@ -40,6 +40,10 @@ npm run build       # comprobar antes de subir
 Flujo recomendado: crear una rama, subirla, revisar la vista previa de Vercel, abrir un pull request y fusionarlo a `main` para publicar.
 
 ## Historial
+
+### 17 dic 2026 (curso renombrado a «IA al día 2027», PR #36, publicado)
+
+A pedido de Carlos, el curso se llama **«IA al día 2027»** (el subtítulo sigue siendo «…antes de comenzar 2027» y la edición es de diciembre de 2026). La página pasó a `public/cursos/ia-al-dia-2027/` y se sirve en `/cursos/ia-al-dia-2027/`. `vercel.json` tiene ahora una sección `redirects` que manda `/cursos/ia-al-dia-2026` (con y sin `/`, y su aviso de privacidad) a la dirección nueva con redirección permanente. Imagen para compartir rehecha (`assets/og-ia-al-dia-2027.jpg`). Menú, pie y sitemap apuntan a la dirección nueva. Verificado en producción: la nueva responde 200 y la vieja redirige (308). Lo que sigue abajo sobre la versión «2026» describe la publicación original; las rutas actuales son las de 2027.
 
 ### 17 dic 2026 (curso «IA al día 2026», PR #34, publicado)
 
